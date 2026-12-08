@@ -5,7 +5,7 @@ clear;
 clc;
 
 %% Experimental settings
-DATASET_NAME = 'ProteinTest_6621n_357d_3c_CDKM200.mat';
+DATASET_NAME = 'MSRA25_1799n_256d_12c_uni_CDKM200.mat';
 POOL_SIZE = 200;
 m = 20;
 NUM_RUNS = 10;
