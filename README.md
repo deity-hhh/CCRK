@@ -18,6 +18,16 @@ CCRK enriches base-partition representations through contextual cluster-relation
 - `utils/`: Evaluation metrics and auxiliary functions.
 - `datasets/`: Benchmark base-partition pools and reference labels.
 
+## Large-scale Dataset
+
+SVHN-Extra is provided separately via GitHub Releases
+due to its file size.
+
+[Download SVHN-Extra (MAT file)](https://github.com/deity-hhh/CCRK/releases/download/v1.0.0/SVHNExtra_531131n_3072d_10c_LKM200.mat)
+
+Place the downloaded file in the `datasets/` directory
+before running `demo.m`.
+
 ## Usage
 
 1. Download or clone this repository.
